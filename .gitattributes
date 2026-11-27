@@ -1,0 +1,16 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# C# script files
+*.cs text diff=csharp
+*.cginc text
+*.shader text
+*.json text
+*.md text
+
+# Unity YAML files
+*.mat -diff
+*.prefab -diff
+*.unity -diff
+*.asset -diff
+*.scenetemplate -diff
